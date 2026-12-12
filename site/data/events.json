@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T00:52:33.959Z",
-  "lastSuccessAt": "2026-12-11T00:52:33.959Z",
+  "generatedAt": "2026-12-12T00:58:55.720Z",
+  "lastSuccessAt": "2026-12-12T00:58:55.720Z",
   "window": {
-    "start": "2026-12-06",
-    "end": "2026-12-26"
+    "start": "2026-12-07",
+    "end": "2026-12-27"
   },
   "source": {
     "url": "https://job.dlut.edu.cn/",
@@ -41,7 +41,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-07T21:11:24.540Z",
-      "lastSeenAt": "2026-12-11T00:52:33.959Z",
+      "lastSeenAt": "2026-12-12T00:58:55.720Z",
       "changes": [
         "new"
       ]
@@ -87,7 +87,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-02T05:12:59.668Z",
-      "lastSeenAt": "2026-12-11T00:52:33.959Z",
+      "lastSeenAt": "2026-12-12T00:58:55.720Z",
       "changes": [
         "new"
       ]
@@ -133,7 +133,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-03T09:36:42.767Z",
-      "lastSeenAt": "2026-12-11T00:52:33.959Z",
+      "lastSeenAt": "2026-12-12T00:58:55.720Z",
       "changes": [
         "new"
       ]
@@ -162,7 +162,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-08T19:53:41.941Z",
-      "lastSeenAt": "2026-12-11T00:52:33.959Z",
+      "lastSeenAt": "2026-12-12T00:58:55.720Z",
       "changes": [
         "new"
       ]
@@ -248,7 +248,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-11T00:52:33.959Z",
-      "lastSeenAt": "2026-12-11T00:52:33.959Z",
+      "lastSeenAt": "2026-12-12T00:58:55.720Z",
       "changes": [
         "new"
       ]
