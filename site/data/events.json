@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T03:20:07.982Z",
-  "lastSuccessAt": "2026-12-16T03:20:07.982Z",
+  "generatedAt": "2026-12-16T18:31:06.804Z",
+  "lastSuccessAt": "2026-12-16T18:31:06.804Z",
   "window": {
-    "start": "2026-12-11",
-    "end": "2026-12-31"
+    "start": "2026-12-12",
+    "end": "2027-01-01"
   },
   "source": {
     "url": "https://job.dlut.edu.cn/",
@@ -41,7 +41,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-08T19:53:41.941Z",
-      "lastSeenAt": "2026-12-16T03:20:07.982Z",
+      "lastSeenAt": "2026-12-16T18:31:06.804Z",
       "changes": [
         "new"
       ]
@@ -70,7 +70,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-16T03:20:07.982Z",
+      "lastSeenAt": "2026-12-16T18:31:06.804Z",
       "changes": [
         "new"
       ]
@@ -156,7 +156,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-11T00:52:33.959Z",
-      "lastSeenAt": "2026-12-16T03:20:07.982Z",
+      "lastSeenAt": "2026-12-16T18:31:06.804Z",
       "changes": [
         "new"
       ]
@@ -202,7 +202,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-16T03:20:07.982Z",
+      "lastSeenAt": "2026-12-16T18:31:06.804Z",
       "changes": [
         "new"
       ]
@@ -256,7 +256,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-16T03:20:07.982Z",
+      "lastSeenAt": "2026-12-16T18:31:06.804Z",
       "changes": [
         "new"
       ]
@@ -334,7 +334,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-16T03:20:07.982Z",
+      "lastSeenAt": "2026-12-16T18:31:06.804Z",
       "changes": [
         "new"
       ]
