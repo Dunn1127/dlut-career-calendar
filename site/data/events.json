@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:24:23.045Z",
-  "lastSuccessAt": "2026-12-21T17:24:23.045Z",
+  "generatedAt": "2026-12-23T15:21:13.266Z",
+  "lastSuccessAt": "2026-12-23T15:21:13.266Z",
   "window": {
-    "start": "2026-12-17",
-    "end": "2027-01-06"
+    "start": "2026-12-18",
+    "end": "2027-01-07"
   },
   "source": {
     "url": "https://job.dlut.edu.cn/",
@@ -98,7 +98,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-11T00:52:33.959Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -144,7 +144,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -173,7 +173,7 @@
       "detailStatus": "unavailable",
       "availability": "listed",
       "firstSeenAt": "2026-12-18T14:31:03.950Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new",
         "time"
@@ -208,7 +208,7 @@
       "detailStatus": "unavailable",
       "availability": "listed",
       "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -237,7 +237,7 @@
       "detailStatus": "unavailable",
       "availability": "listed",
       "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -266,7 +266,7 @@
       "detailStatus": "unavailable",
       "availability": "listed",
       "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -320,7 +320,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -358,7 +358,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-18T14:31:03.950Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -412,7 +412,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-18T14:31:03.950Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -490,7 +490,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-16T03:20:07.982Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -519,7 +519,7 @@
       "detailStatus": "unavailable",
       "availability": "listed",
       "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -548,7 +548,7 @@
       "detailStatus": "unavailable",
       "availability": "listed",
       "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
@@ -602,7 +602,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-18T14:31:03.950Z",
-      "lastSeenAt": "2026-12-21T17:24:23.045Z",
+      "lastSeenAt": "2026-12-23T15:21:13.266Z",
       "changes": [
         "new"
       ]
