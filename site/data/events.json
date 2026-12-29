@@ -1,133 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:19:36.181Z",
-  "lastSuccessAt": "2026-12-28T18:19:36.181Z",
+  "generatedAt": "2026-12-29T16:05:32.664Z",
+  "lastSuccessAt": "2026-12-29T16:05:32.664Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-13"
+    "start": "2026-12-25",
+    "end": "2027-01-14"
   },
   "source": {
     "url": "https://job.dlut.edu.cn/",
     "label": "大连理工大学就业信息网"
   },
   "sync": {
-    "status": "partial",
-    "fetchedCount": 3,
-    "detailFailures": 2,
+    "status": "ok",
+    "fetchedCount": 0,
+    "detailFailures": 0,
     "detailSkipped": 0
   },
-  "events": [
-    {
-      "id": "other:40d2c65d8a754233a46f7162c8d659c7",
-      "kind": "other",
-      "title": "高途教育科技集团-研后专场招聘宣讲",
-      "company": "",
-      "startAt": "2026-12-24T07:00:00.000Z",
-      "endAt": "2026-12-24T08:30:00.000Z",
-      "date": "2026-12-24",
-      "venue": "校外空中宣讲会（606791300）",
-      "campus": "",
-      "building": "",
-      "sourceUrl": "https://job.dlut.edu.cn/f/recruitmentFair/show?recruitmentFairId=40d2c65d8a754233a46f7162c8d659c7",
-      "companyInfo": {
-        "nature": "",
-        "scale": "",
-        "website": "",
-        "introduction": ""
-      },
-      "jobs": [],
-      "participants": [],
-      "description": "",
-      "detailStatus": "unavailable",
-      "availability": "listed",
-      "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-28T18:19:36.181Z",
-      "changes": [
-        "new"
-      ]
-    },
-    {
-      "id": "other:f6583e460e4b43a19a9d1f9c6a91f46d",
-      "kind": "other",
-      "title": "康龙化成2027届合成岗位专场【空中宣讲会】",
-      "company": "",
-      "startAt": "2026-12-24T09:00:00.000Z",
-      "endAt": "2026-12-24T09:00:00.000Z",
-      "date": "2026-12-24",
-      "venue": "校外空中宣讲会（https://meeting.tencent.com/dm/eCXf56tSBUtI）",
-      "campus": "",
-      "building": "",
-      "sourceUrl": "https://job.dlut.edu.cn/f/recruitmentFair/show?recruitmentFairId=f6583e460e4b43a19a9d1f9c6a91f46d",
-      "companyInfo": {
-        "nature": "",
-        "scale": "",
-        "website": "",
-        "introduction": ""
-      },
-      "jobs": [],
-      "participants": [],
-      "description": "",
-      "detailStatus": "unavailable",
-      "availability": "listed",
-      "firstSeenAt": "2026-12-19T13:43:07.648Z",
-      "lastSeenAt": "2026-12-28T18:19:36.181Z",
-      "changes": [
-        "new"
-      ]
-    },
-    {
-      "id": "talk:4545205ab1504f04b7255d44b4b60400",
-      "kind": "talk",
-      "title": "四川省宜宾普什集团2027届校园招聘宣讲会",
-      "company": "四川省宜宾普什集团有限公司",
-      "startAt": "2026-12-24T15:30:00+08:00",
-      "endAt": "2026-12-24T17:30:00+08:00",
-      "date": "2026-12-24",
-      "venue": "综合教学2号楼A404",
-      "campus": "大连凌水主校区",
-      "building": "综合教学2号楼",
-      "sourceUrl": "https://job.dlut.edu.cn/f/recruitmentFair/show?recruitmentFairId=4545205ab1504f04b7255d44b4b60400",
-      "companyInfo": {
-        "nature": "国有企业",
-        "scale": "1000以上",
-        "website": "",
-        "introduction": ""
-      },
-      "jobs": [
-        {
-          "title": "技术研发类",
-          "education": "本科,硕士,博士",
-          "majors": "不限专业",
-          "city": "四川省宜宾市,四川省成都市",
-          "headcount": "45",
-          "description": "机械类、材料类、设计类、电气类、计算机软件类、信息通信类等专业。工作地点涉及宜宾、成都、重庆等地，各单位具体需求岗位、需求专业、需求人数、工作地点、单位介绍，请前往宣讲会现场了解，也可关注“普什集团招聘”微信公号获取。具体需求信息以正式招聘公告发布的为准。"
-        },
-        {
-          "title": "市场营销类",
-          "education": "本科,硕士",
-          "majors": "不限专业",
-          "city": "四川省宜宾市,四川省成都市",
-          "headcount": "5",
-          "description": "经管类、语言类等专业。工作地点涉及宜宾、成都、重庆等地，各单位具体需求岗位、需求专业、需求人数、工作地点、单位介绍，请前往宣讲会现场了解，也可关注“普什集团招聘”微信公号获取。具体需求信息以正式招聘公告发布的为准。"
-        },
-        {
-          "title": "经营管理类",
-          "education": "硕士",
-          "majors": "不限专业",
-          "city": "四川省宜宾市,四川省成都市",
-          "headcount": "15",
-          "description": "财会类、经管类、纪检类、文传类、法律类、机械类、材料类等专业。工作地点涉及宜宾、成都、重庆等地，各单位具体需求岗位、需求专业、需求人数、工作地点、单位介绍，请前往宣讲会现场了解，也可关注“普什集团招聘”微信公号获取。具体需求信息以正式招聘公告发布的为准。"
-        }
-      ],
-      "participants": [],
-      "description": "普什集团2027届校园招聘简章\n\n一、公司简介\n\n四川省宜宾普什集团有限公司（以下简称“普什集团”）是四川省宜宾五粮液集团有限公司全资子集团公司，位于四川省宜宾市临港经开区长江北路西段附三段17号，现有员工7000余人，各类专业技能、技术人员近1700人，共有全资、托管、控股、参股公司30家子公司，已获得国家、省、市等各级科技进步奖60余项，授权专利850余件；建成国家、省、市各级创新平台34个。拥有“现代包装”“高端装备”两大产业集群。2025年，位列“四川制造业企业100强”第11名。2025年实现销售收入206.2亿元，利税21.7亿元。\n\n现代包装产业集群主要涉及智慧包装、绿色功能性新材料、RFID防伪溯源、精密注塑模具及系统集成、医疗耗材及医药包材、管材管件等细分业务。高端装备产业集群涵盖加工中心（含五轴）及柔性制造系统、绿色燃气发电机组及电站工程建设和运维服务、液压泵成套装备、精密铸造及精加工、航天关键零部件加工、增程式发动机及其他汽车关键零部件制造等细分业务。\n\n二、招聘岗位\n\n岗位类别\n\n主要需求专业类别\n\n学历层次\n\n职能管理类\n\n财会类、经管类\n\n硕士\n\n技术研发类\n\n机械类、材料类、电气类、工业设计类、计算机软件类、信息通信类等\n\n博士/硕士/本科\n\n市场营销类\n\n经管类、机械类等\n\n硕士/本科\n\n生产操作类\n\n机械类、材料类、化工类、模具类、电气类、数控类、计算机类等\n\n本科\n\n工作地点涉及宜宾、成都、重庆与绵阳，各单位具体需求岗位、需求专业、需求人数、工作地点、单位介绍，请前往宣讲会现场了解，具体需求信息以正式招聘公告发布的为准。\n\n三、薪酬福利\n\n（一）薪酬：公司提供具有竞争力的薪酬水平，具体薪酬标准可在宣讲会时询问，或咨询招聘公告中的应聘公司，优秀博士人才可面议薪酬。\n\n（二）福利：社会保险（五险）、补充医疗保险、住房公积金，周末双休、带薪年假、购物卡、餐费补贴、节日慰问、生日慰问，电梯公寓、职工食堂、健康体检、免费上下班车等。具体福利内容不同用工单位、不同岗位有所差异，具体可在宣讲会现场咨询，或直接询问招聘公告中的应聘单位。\n\n四、招聘流程\n\n按照发布招聘公告→报名→资格审核→笔试→面试→体检与背景调查→公示及录用。\n\n五、报名要求\n\n招聘公告请登录宜宾国企招聘网（https://ybgqzp.com/）在“招聘公告”栏获取，也可关注“普什集团招聘”微信公号中发布的跳转链接。请应聘者按照招聘公告中投递简历。原则上，应聘一个公司只能投递一个岗位。",
-      "detailStatus": "ok",
-      "availability": "listed",
-      "firstSeenAt": "2026-12-18T14:31:03.950Z",
-      "lastSeenAt": "2026-12-28T18:19:36.181Z",
-      "changes": [
-        "new"
-      ]
-    }
-  ]
+  "events": []
 }
